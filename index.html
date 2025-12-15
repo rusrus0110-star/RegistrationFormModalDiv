@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <button class="openModalBtn">Registration</button>
+
+    <div class="modal modalHidden">
+      <div class="modalBody">
+        <button class="closeModalBtn">✖</button>
+         <h2>Register</h2>
+
+    <form class="registerForm" novalidate>
+      <!-- Username -->
+      <div class="formGroup">
+        <label for="username">Username *</label>
+        <input type="text" id="username" name="username" />
+        <small class="error"></small>
+      </div>
+
+      <!-- Email -->
+      <div class="formGroup">
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" />
+        <small class="error"></small>
+      </div>
+
+      <!-- Password -->
+      <div class="formGroup">
+        <label for="password">Password *</label>
+        <input type="password" id="password" name="password" />
+        <small class="error"></small>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="formGroup">
+        <label for="confirmPassword">Confirm password *</label>
+        <input type="password" id="confirmPassword" />
+        <small class="error"></small>
+      </div>
+
+      <!-- First name -->
+      <div class="formGroup">
+        <label for="firstName">First name *</label>
+        <input type="text" id="firstName" name="firstName" />
+        <small class="error"></small>
+      </div>
+
+      <!-- Last name -->
+      <div class="formGroup">
+        <label for="lastName">Last name *</label>
+        <input type="text" id="lastName" name="lastName" />
+        <small class="error"></small>
+      </div>
+
+      <!-- Age -->
+      <div class="formGroup">
+        <label for="age">Age *</label>
+        <input type="number" id="age" name="age" min="18" max="100" />
+        <small class="error"></small>
+      </div>
+
+      <!-- Terms -->
+      <div class="formGroup checkboxGroup">
+        <label>
+          <input type="checkbox" id="terms" />
+          I agree to the terms of use
+        </label>
+        <small class="error"></small>
+      </div>
+
+      <!-- Buttons -->
+      <div class="formActions">
+        <button type="submit" class="submitBtn" disabled>
+          Register
+        </button>
+        <button type="button" class="cancelBtn">
+          Cancel
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
